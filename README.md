@@ -1,20 +1,20 @@
-Java JSP Inventory Management App
-A simple web application for managing product inventory, built with Java Servlets, JSP, and MySQL. This project demonstrates basic CRUD (Create, Read, Update, Delete) functionality in a Java web environment.
+# Java JSP Inventory Management App
 
-Features
-View all products in the inventory.
+A simple **web application** for managing product inventory, built with **Java Servlets**, **JSP**, and **MySQL**.  
+This project demonstrates basic **CRUD** (Create, Read, Update, Delete) functionality in a Java web environment.
 
-Add new products to the database.
+---
 
-Update product quantities directly from the list.
+## 📌 Features
+- **View** all products in the inventory.
+- **Add** new products to the database.
+- **Update** product quantities directly from the list.
+- **Delete** products from the inventory.
 
-Remove products from the inventory.
+---
 
-Tech Stack
-Backend: Java Servlets
-
-Frontend: JSP, JSTL, HTML/CSS
-
-Database: MySQL
-
-Web Server: Apache Tomcat
+## 🛠 Tech Stack
+- **Backend:** Java Servlets
+- **Frontend:** JSP, JSTL, HTML, CSS
+- **Database:** MySQL
+- **Web Server:** Apache Tomcat
